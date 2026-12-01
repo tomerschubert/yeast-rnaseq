@@ -1,0 +1,5 @@
+run,sample,condition,replicate
+SRR25248677,control_A,control,A
+SRR25248676,control_B,control,B
+SRR25248679,heatshock_A,heat_shock,A
+SRR25248678,heatshock_B,heat_shock,B
